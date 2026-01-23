@@ -1,0 +1,19 @@
+---
+title           : "Mochi Essay"
+date            : 2026-01-22T10:18:17Z
+slug            : "mochi-essay"  # slug (URL segment) for this post
+
+description     : "Enter the post description (a short SEO-friendly blurb)"
+summary         : "Enter a brief summary of the post (used in list previews)"
+keywords        : ["SEO keyword 1", "SEO keyword 2", "SEO keyword 3"]
+categories      : ["Some category", "Another category"]
+tags            : ["tag-a", "tag-b"]
+
+params:
+  neso:
+    show_toc   : false  # show the table of contents
+    cover:     # cover image settings (remove this whole block if you have no cover)
+      image    : "wallhaven-blueferrari" # just put the filename if the cover lives in the same bundle as the md
+      caption  : "<cover caption>"    # optional; shown under the cover image
+      alt_text : "<cover alt text>"   # optional; accessibility text
+---

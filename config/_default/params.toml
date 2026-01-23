@@ -1,0 +1,182 @@
+# =========================
+# Params
+# =========================
+
+[neso]
+time_format                   = "January 2, 2006"
+disable_responsive_menu       = false
+ext_link_indicator            = false
+ext_link_no_opener_referrer   = false
+ext_link_new_window           = false
+show_full_content_in_rss      = false
+archive_includes_all_sections = false
+disable_scroll_to_top         = false
+footer_text                   = ""
+hide_copyright                = false
+hide_footer                   = false
+force_color_scheme            = false
+display_short_lang_name       = false
+support_theme_author          = false
+
+
+# -------------------------
+# Branding
+# -------------------------
+[neso.branding]
+logo_text             = "swilld"
+hide_logo_text        = false
+logo_image            = ""
+logo_image_dark       = ""
+logo_image_width      = ""
+logo_image_height     = ""
+og_image              = ""
+favicon_ico           = ""
+favicon_svg           = ""
+apple_touch_icon      = ""
+pwa_short_title       = ""
+pwa_theme_color_light = ""
+pwa_theme_color_dark  = ""
+pwa_icon_svg          = ""
+pwa_icon_192          = ""
+pwa_icon_512          = ""
+pwa_icon_maskable_svg = ""
+pwa_icon_maskable_192 = ""
+pwa_icon_maskable_512 = ""
+
+# Socials
+
+[neso.social]
+[[neso.social.links]]
+    name                           = "Github"
+    url                            = "https://github.com/swilldd"
+
+[[neso.social.links]]
+name                           = "Bluesky"
+url                            = "https://bsky.com/"
+
+
+[[neso.social.links]]
+name                           = "Linkedin"
+url                            = "https://linkedin.com/"
+
+# -------------------------
+# Home
+# -------------------------
+[neso.home]
+display_mode = "profile"
+
+[neso.home.list]
+featured_entries_limit = 3
+hide_view_archives_cta = false
+
+[neso.home.profile]
+avatar_image          = "img/profilepic.webp"
+avatar_image_alt_text = ""
+avatar_image_size     = ""
+avatar_image_size_sm  = ""
+
+[[neso.home.profile.link_btns]]
+label = "Let's Talk"
+url   = "mailto://swilldd@pm.me"
+
+[[neso.home.profile.link_btns]]
+label = "Projects"
+url   = "https://github.com/swilldd"
+
+
+# -------------------------
+# List pages
+# -------------------------
+[neso.list]
+provide_rss_for_each_list      = true
+prominent_first_entry          = true
+hide_page_nums                 = false
+hide_summary                   = false
+hide_cover_image               = false
+disable_responsive_cover_image = false
+
+
+# -------------------------
+# Page
+# -------------------------
+[neso.page]
+ext_link_indicator          = true
+ext_link_no_opener_referrer = false
+ext_link_new_window         = true
+show_breadcrumbs            = false
+hide_description_in_single  = false
+hide_metadata               = false
+show_reading_time           = false
+show_word_count             = true
+show_author                 = true
+show_canonical_link         = false
+canonical_link_text         = ""
+full_size_cover_image_link  = false
+show_toc                    = true
+toc_expanded                = false
+disable_heading_links       = false
+show_prev_next              = true
+show_share                  = true
+share_providers             = ["linkedin", "reddit"]
+show_content_footer         = true
+enable_comments             = false
+hide_copy_code_button       = false
+
+
+# -------------------------
+# SEO
+# -------------------------
+[neso.seo]
+block_indexing   = false
+site_description = ""
+site_keywords    = ["data science", 
+    "entry level data scientist portfolio",
+    "data science projects python",
+    "machine learning beginner projects",
+    "data analysis portfolio",
+    "python data analysis projects",
+    "data science case study",
+    "exploratory data analysis project",
+    "sql data analysis portfolio",
+    "jupyter notebook data science",
+    "data science student portfolio"
+]
+
+site_author      = ["Shanice"]
+
+[neso.seo.schema]
+publisher_type = "Person"
+same_as         = []
+
+[neso.seo.verification]
+google = ""
+bing   = ""
+yandex = ""
+naver  = ""
+
+
+# -------------------------
+# Search
+# -------------------------
+[neso.search]
+is_case_sensitive     = false
+include_score         = false
+include_matches       = false
+min_match_char_length = 1
+should_sort           = true
+find_all_matches      = false
+keys                  = ["title", "permalink", "summary", "content"]
+ignore_location       = true
+location              = 0
+threshold             = 0.3
+distance              = 100
+limit                 = 10
+input_placeholder     = "Title or keyword..."
+
+
+# -------------------------
+# Assets
+# -------------------------
+[neso.assets]
+output_dir             = ""
+disable_fingerprinting = false
