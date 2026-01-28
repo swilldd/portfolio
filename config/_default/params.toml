@@ -64,6 +64,8 @@ url                            = "https://linkedin.com/"
 # -------------------------
 [neso.home]
 display_mode = "profile"
+featured_blog_limit = 2  # Number of blog posts to show
+hide_view_blog_cta = false  # Set to true to hide the "View All Posts" button
 
 [neso.home.list]
 featured_entries_limit = 3
@@ -81,7 +83,7 @@ url   = "mailto://swilldd@pm.me"
 
 [[neso.home.profile.link_btns]]
 label = "Projects"
-url   = "https://github.com/swilldd"
+url   = "/projects"
 
 
 # -------------------------
@@ -180,3 +182,38 @@ input_placeholder     = "Title or keyword..."
 [neso.assets]
 output_dir             = ""
 disable_fingerprinting = false
+
+
+[contact]
+enable = true
+title = "Let's Work Together"
+description = "Have a project in mind or want to chat? I'd love to hear from you."
+email = "your.email@example.com"
+
+[[contact.buttons]]
+text = "Get in Touch"
+url = "/contact/"
+primary = true
+
+[[contact.buttons]]
+text = "View Resume"
+url = "/resume.pdf"
+external = true
+
+[[contact.social]]
+name = "GitHub"
+icon = "github"
+url = "https://github.com/yourusername"
+external = true
+
+[[contact.social]]
+name = "LinkedIn"
+icon = "linkedin"
+url = "https://linkedin.com/in/yourusername"
+external = true
+
+[[contact.social]]
+name = "Twitter"
+icon = "twitter"
+url = "https://twitter.com/yourusername"
+external = true

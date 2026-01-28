@@ -6,7 +6,7 @@ slug            : "{{ .File.ContentBaseName | urlize }}"  # slug (URL segment) f
 description     : "Enter the post description (a short SEO-friendly blurb)"
 summary         : "Enter a brief summary of the post (used in list previews)"
 keywords        : ["SEO keyword 1", "SEO keyword 2", "SEO keyword 3"]
-tags            : ["tag a", "tag b", "tag c"]
+categories            : ["cat a", "cat b", "cat c"]
 
 params:
   neso:

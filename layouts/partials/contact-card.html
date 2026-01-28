@@ -1,0 +1,64 @@
+{{- /* layouts/partials/contact-card.html */ -}}
+
+{{- $contact := site.Params.contact -}}
+
+{{- if $contact.enable }}
+<section class="contact-card bg-neso-bg2 border border-neso-deco3 rounded-lg p-8 md:p-10">
+    <div class="text-center max-w-2xl mx-auto">
+        {{- if $contact.title }}
+            <h2 class="font-bold text-2xl md:text-3xl text-neso-fg1 mb-4">
+                {{ $contact.title }}
+            </h2>
+        {{- end }}
+
+        {{- if $contact.description }}
+            <p class="text-neso-fg2 text-lg mb-6">
+                {{ $contact.description }}
+            </p>
+        {{- end }}
+
+        {{- if $contact.buttons }}
+            <div class="flex flex-wrap justify-center gap-4">
+                {{- range $contact.buttons }}
+                    <a href="{{ .url }}" 
+                       class="btn inline-flex items-center gap-2 px-6 py-3 rounded-full 
+                              {{ if .primary }}bg-neso-splash text-white hover:opacity-90{{ else }}border border-neso-deco3 hover:border-neso-splash{{ end }}"
+                       {{ if .external }}target="_blank" rel="noopener noreferrer"{{ end }}>
+                        {{- if .icon }}
+                            <svg class="size-5 stroke-2 stroke-current fill-none">
+                                <use href="#{{ .icon }}" />
+                            </svg>
+                        {{- end }}
+                        {{ .text }}
+                    </a>
+                {{- end }}
+            </div>
+        {{- end }}
+
+        {{- if $contact.email }}
+            <div class="mt-6 pt-6 border-t border-neso-deco3">
+                <p class="text-neso-fg3 text-sm mb-2">Or email me directly</p>
+                <a href="mailto:{{ $contact.email }}" 
+                   class="text-neso-splash hover:underline font-medium">
+                    {{ $contact.email }}
+                </a>
+            </div>
+        {{- end }}
+
+        {{- if $contact.social }}
+            <div class="mt-6 flex justify-center gap-4">
+                {{- range $contact.social }}
+                    <a href="{{ .url }}" 
+                       class="text-neso-fg3 hover:text-neso-splash transition-colors"
+                       aria-label="{{ .name }}"
+                       {{ if .external }}target="_blank" rel="noopener noreferrer"{{ end }}>
+                        <svg class="size-6 stroke-2 stroke-current fill-none">
+                            <use href="#{{ .icon }}" />
+                        </svg>
+                    </a>
+                {{- end }}
+            </div>
+        {{- end }}
+    </div>
+</section>
+{{- end -}}

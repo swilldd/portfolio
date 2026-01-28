@@ -4,7 +4,7 @@ title = 'swilldd'
 copyright = "© swilldd"
 
 enableRobotsTXT = true
-mainSections  = ["blog","projects"]
+mainSections  = ["projects", "blog"]
 pluralizeListTitles = false
 
 
